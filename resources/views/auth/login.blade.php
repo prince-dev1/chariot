@@ -298,7 +298,7 @@
     
     {{-- Logo Section --}}
     <div class="auth-logo">
-      <img src="{{ asset('images/chariot-logo.png') }}" alt="Chariot Logo" onerror="this.style.display='none'">
+      <img src="{{ asset('images/chariot-logo-white.svg') }}" alt="Chariot Logo" onerror="this.style.display='none'">
       <div class="auth-logo-title">CHARIOT</div>
       <div class="auth-logo-subtitle">Ride with Purpose</div>
     </div>

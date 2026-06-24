@@ -738,6 +738,17 @@ h6 { font-size: var(--text-base); }
   border-radius: var(--radius-md);
   color: white;
   cursor: pointer;
+
+/* Specific rule: ensure the Chariot logo has a white background only for the logo image */
+.chariot-navbar img[src$="chariot-logo.png"],
+.chariot-sidebar img[src$="chariot-logo.png"],
+img[src$="chariot-logo.png"] {
+  background-color: var(--clr-white);
+  display: inline-block;
+  padding: 4px; /* small breathing room */
+  border-radius: 6px;
+  line-height: 0; /* avoid extra vertical space */
+}
   transition: var(--transition-fast);
   flex-shrink: 0;
 }

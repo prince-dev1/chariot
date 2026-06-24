@@ -235,7 +235,7 @@
   <aside class="chariot-sidebar admin-sidebar" id="chariotSidebar">
 
     <a href="{{ route('admin.dashboard') }}" class="sidebar-brand">
-      <img src="{{ asset('images/chariot-logo.png') }}" alt="Chariot" width="36" height="36">
+      <img src="{{ asset('images/chariot-logo-white.svg') }}" alt="Chariot" width="36" height="36">
       <div>
         <div class="sidebar-brand-text">CHARIOT</div>
         <div class="sidebar-brand-tagline">Admin Panel</div>
@@ -310,7 +310,7 @@
         <i class="fa-solid fa-bars"></i>
       </button>
       <a href="{{ route('admin.dashboard') }}" class="navbar-brand-link">
-        <img src="{{ asset('images/chariot-logo.png') }}" alt="Chariot" width="30" height="30">
+        <img src="{{ asset('images/chariot-logo-white.svg') }}" alt="Chariot" width="30" height="30">
         <span class="navbar-brand-name d-none d-sm-inline">CHARIOT</span>
       </a>
       <!-- Admin badge in navbar -->
